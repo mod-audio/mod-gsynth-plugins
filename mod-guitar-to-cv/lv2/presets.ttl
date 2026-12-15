@@ -1,0 +1,67 @@
+@prefix lv2:  <http://lv2plug.in/ns/lv2core#> .
+@prefix pset: <http://lv2plug.in/ns/ext/presets#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://mod.audio/plugins/guitar-to-cv#preset-guitar>
+    a pset:Preset ;
+    lv2:appliesTo <https://mod.audio/plugins/guitar-to-cv> ;
+    rdfs:label "Guitar" ;
+    lv2:port [ lv2:symbol "tracking" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "sensitivity" ; pset:value 50.0 ] ;
+    lv2:port [ lv2:symbol "confidence" ; pset:value 12.5 ] ;
+    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "transpose" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "glide" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "hold_pitch" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "retrigger" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "compress" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "dyn_gain" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "dyn_release" ; pset:value 50.0 ] .
+
+<https://mod.audio/plugins/guitar-to-cv#preset-guitar-legato>
+    a pset:Preset ;
+    lv2:appliesTo <https://mod.audio/plugins/guitar-to-cv> ;
+    rdfs:label "Guitar Legato" ;
+    lv2:port [ lv2:symbol "tracking" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "sensitivity" ; pset:value 50.0 ] ;
+    lv2:port [ lv2:symbol "confidence" ; pset:value 12.5 ] ;
+    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "transpose" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "glide" ; pset:value 60.0 ] ;
+    lv2:port [ lv2:symbol "hold_pitch" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "retrigger" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "compress" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "dyn_gain" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "dyn_release" ; pset:value 50.0 ] .
+
+<https://mod.audio/plugins/guitar-to-cv#preset-bass-4>
+    a pset:Preset ;
+    lv2:appliesTo <https://mod.audio/plugins/guitar-to-cv> ;
+    rdfs:label "4-String Bass" ;
+    lv2:port [ lv2:symbol "tracking" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "sensitivity" ; pset:value 50.0 ] ;
+    lv2:port [ lv2:symbol "confidence" ; pset:value 12.5 ] ;
+    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "transpose" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "glide" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "hold_pitch" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "retrigger" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "compress" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "dyn_gain" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "dyn_release" ; pset:value 50.0 ] .
+
+<https://mod.audio/plugins/guitar-to-cv#preset-bass-5>
+    a pset:Preset ;
+    lv2:appliesTo <https://mod.audio/plugins/guitar-to-cv> ;
+    rdfs:label "5-String Bass" ;
+    lv2:port [ lv2:symbol "tracking" ; pset:value 2.0 ] ;
+    lv2:port [ lv2:symbol "sensitivity" ; pset:value 50.0 ] ;
+    lv2:port [ lv2:symbol "confidence" ; pset:value 12.5 ] ;
+    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "transpose" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "glide" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "hold_pitch" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "retrigger" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "compress" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "dyn_gain" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "dyn_release" ; pset:value 50.0 ] .

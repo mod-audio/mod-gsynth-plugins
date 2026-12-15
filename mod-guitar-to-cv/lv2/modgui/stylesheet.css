@@ -1,0 +1,117 @@
+/* Guitar-to-CV: white CV-plugin look (tools/cv-modgui.py) */
+.cvw-mod-guitar-to-cv{{{cns}}} {
+    background-image: url(/resources/bg.png{{{ns}}});
+    background-repeat: no-repeat;
+    width: 440px;
+    height: 420px;
+    position: absolute;
+}
+
+/* PORTS: inputs and outputs line up with the labels drawn on bg.png */
+.cvw-mod-guitar-to-cv{{{cns}}} .mod-pedal-input {
+    top: 180px;
+}
+.cvw-mod-guitar-to-cv{{{cns}}} .mod-pedal-output {
+    top: 72px;
+}
+.cvw-mod-guitar-to-cv{{{cns}}} .mod-pedal-output .mod-audio-output,
+.cvw-mod-guitar-to-cv{{{cns}}} .mod-pedal-output .mod-cv-output {
+    margin-bottom: 12px;
+}
+
+/* BYPASS LIGHT AND FOOTSWITCH (Audio to CV's places) */
+.cvw-mod-guitar-to-cv{{{cns}}} .mod-light {
+    position: absolute;
+    background-image: url(/resources/lights.png{{{ns}}});
+    background-size: auto 25px;
+    background-position: left center;
+    height: 25px;
+    width: 25px;
+    top: 11px;
+    right: 30px;
+}
+.cvw-mod-guitar-to-cv{{{cns}}} .mod-light.on { background-position: left center; }
+.cvw-mod-guitar-to-cv{{{cns}}} .mod-light.off { background-position: right center; }
+.cvw-mod-guitar-to-cv{{{cns}}} .mod-switch {
+    background-image: url(/resources/switch_key.png{{{ns}}});
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    top: 30px;
+    right: 28px;
+    cursor: pointer;
+    height: 38.5px;
+    width: 28px;
+    position: absolute;
+    z-index: 30;
+}
+.cvw-mod-guitar-to-cv{{{cns}}} .mod-switch.on { background-position: center top; top: 40px; }
+.cvw-mod-guitar-to-cv{{{cns}}} .mod-switch.off { background-position: center bottom; }
+
+/* CONTROLS */
+.cvw-mod-guitar-to-cv{{{cns}}} .cvw-ctl {
+    position: absolute;
+    background-repeat: no-repeat;
+    cursor: pointer;
+    z-index: 30;
+}
+.cvw-mod-guitar-to-cv{{{cns}}} .cvw-knob {
+    width: 53px;
+    height: 53px;
+    background-size: auto 53px;
+}
+.cvw-mod-guitar-to-cv{{{cns}}} .cvw-knob-70 { background-image: url(/resources/knob-70.png{{{ns}}}); }
+.cvw-mod-guitar-to-cv{{{cns}}} .cvw-knob-25 { background-image: url(/resources/knob-25.png{{{ns}}}); }
+.cvw-mod-guitar-to-cv{{{cns}}} .cvw-knob-7 { background-image: url(/resources/knob-7.png{{{ns}}}); }
+.cvw-mod-guitar-to-cv{{{cns}}} .cvw-select {
+    position: absolute;
+    z-index: 60;
+    width: 100px;
+    height: 22px;
+    box-sizing: border-box;
+    cursor: pointer;
+    background: linear-gradient(#55585a, #2a2c2e 55%, #1e2022);
+    box-shadow: 1px 2px 2px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.18);
+    color: #ececec;
+    font: bold 11px/22px "Nimbus Mono PS", "Courier New", monospace;
+    text-shadow: 0 1px 0 rgba(0,0,0,.6);
+}
+.cvw-mod-guitar-to-cv{{{cns}}} .cvw-select:after {
+    content: "";
+    position: absolute;
+    right: 7px;
+    top: 9px;
+    border: 4px solid transparent;
+    border-top-color: #ececec;
+}
+.cvw-mod-guitar-to-cv{{{cns}}} .cvw-select .cvw-select-value {
+    padding: 0 18px 0 7px;
+    white-space: nowrap;
+    overflow: hidden;
+}
+.cvw-mod-guitar-to-cv{{{cns}}} .cvw-select .mod-enumerated-list {
+    display: none;
+    position: absolute;
+    left: 0;
+    top: 23px;
+    min-width: 100%;
+    z-index: 100;
+    background: #2a2c2e;
+    box-shadow: 1px 3px 6px rgba(0,0,0,.5);
+}
+.cvw-mod-guitar-to-cv{{{cns}}} .cvw-select .mod-enumerated-list > div {
+    padding: 0 7px;
+    line-height: 22px;
+    white-space: nowrap;
+}
+.cvw-mod-guitar-to-cv{{{cns}}} .cvw-select .mod-enumerated-list > div:hover {
+    background: #45484b;
+}
+.cvw-mod-guitar-to-cv{{{cns}}} .cvw-select .mod-enumerated-list > div.selected {
+    color: #ffffff;
+    box-shadow: inset 3px 0 0 #e0402a;
+}
+.cvw-mod-guitar-to-cv{{{cns}}} .cvw-switch {
+    width: 48px;
+    height: 14px;
+    background-image: url(/resources/switch.png{{{ns}}});
+}

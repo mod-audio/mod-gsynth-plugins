@@ -1,0 +1,23 @@
+@prefix lv2:  <http://lv2plug.in/ns/lv2core#> .
+@prefix pset: <http://lv2plug.in/ns/ext/presets#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://mod.audio/plugins/guitar-to-cv>
+    a lv2:Plugin ;
+    lv2:binary <mod-guitar-to-cv.so> ;
+    rdfs:seeAlso <mod-guitar-to-cv.ttl> .
+
+<https://mod.audio/plugins/guitar-to-cv>
+    rdfs:seeAlso <modgui.ttl> .
+
+<https://mod.audio/plugins/guitar-to-cv#preset-guitar>
+    a pset:Preset ; lv2:appliesTo <https://mod.audio/plugins/guitar-to-cv> ; rdfs:label "Guitar" ; rdfs:seeAlso <presets.ttl> .
+
+<https://mod.audio/plugins/guitar-to-cv#preset-guitar-legato>
+    a pset:Preset ; lv2:appliesTo <https://mod.audio/plugins/guitar-to-cv> ; rdfs:label "Guitar Legato" ; rdfs:seeAlso <presets.ttl> .
+
+<https://mod.audio/plugins/guitar-to-cv#preset-bass-4>
+    a pset:Preset ; lv2:appliesTo <https://mod.audio/plugins/guitar-to-cv> ; rdfs:label "4-String Bass" ; rdfs:seeAlso <presets.ttl> .
+
+<https://mod.audio/plugins/guitar-to-cv#preset-bass-5>
+    a pset:Preset ; lv2:appliesTo <https://mod.audio/plugins/guitar-to-cv> ; rdfs:label "5-String Bass" ; rdfs:seeAlso <presets.ttl> .
