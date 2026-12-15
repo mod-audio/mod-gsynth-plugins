@@ -34,8 +34,13 @@ LV2 plugin, `https://mod.audio/plugins/gsynth-bassline`. One audio input, stereo
 | Tracking | enum | 0..2 | 0 |
 | Dry Thru FX | toggle | 0..1 | 0 |
 | Octave | int | -2..2 | 0 |
+| Filter Model | enum | 0..1 | 0 |
+| Moog HPF | toggle | 0..1 | 0 |
+| HPF Freq | float | 20.0..2000.0 | 150.0 |
+| HPF Drive | float | -24.0..10.0 | 0.0 |
+| DYN>Drive | float | 0.0..24.0 | 0.0 |
 
-Presets: Octave Down, Funky Drop, Reso Funk, Wide Open, Chorus Octave, Dark Drive, Industrial, Sidechain.
+Presets: Octave Down, Funky Drop, Reso Funk, Wide Open, Chorus Octave, Dark Drive, Industrial, Sidechain, Moog Sub, Moog Pluck, Ladder Growl, Picked Bite, Moog Wobble, Round Moog, Acid Ladder, Fuzz Octaves.
 
 ## Where it comes from
 
@@ -48,6 +53,7 @@ plus a few written for this project:
 | --- | --- | --- |
 | AMS VCO3, VCF, VCA and LFO2 | Matthias Nagorni, Aurelien Leblond (ams-lv2) | GPL-2.0 |
 | Onset detector, attack/decay envelope, noise, chorus | MOD Audio, written for mod-gsynth-creator | GPL-3.0-or-later |
+| Moog ladder low-pass and high-pass (MCP plugins, LV2 port fomp) | Fons Adriaensen; David Robillard (fomp) | GPL-2.0-or-later |
 | Invada Compressor | Fraser Stuart | GPL-2.0-or-later |
 | MOD CV utilities | MOD Devices | GPL-2.0-or-later |
 | AudioToCV Pitch, on aubio's yinfast | Bram Giesen, falkTX; Paul Brossier (aubio) | GPL-3.0-or-later |

@@ -20,7 +20,7 @@
 
     lv2:project <https://mod.audio/plugins/gsynth-flexible> ;
     lv2:minorVersion 1 ;
-    lv2:microVersion 0 ;
+    lv2:microVersion 4 ;
 
     mod:brand "MOD" ;
     mod:label "GSynth Flex" ;
@@ -186,7 +186,7 @@ Turn Sensitivity down if the synth reacts to string noise, up if soft notes are 
         lv2:name "VCF Type" ;
         lv2:default 0 ;
         lv2:minimum 0 ;
-        lv2:maximum 7 ;
+        lv2:maximum 8 ;
         lv2:portProperty lv2:integer, lv2:enumeration ;
         lv2:scalePoint [ rdfs:label "Resonant Lowpass" ; rdf:value 0 ] ,
                        [ rdfs:label "Lowpass" ; rdf:value 1 ] ,
@@ -195,7 +195,8 @@ Turn Sensitivity down if the synth reacts to string noise, up if soft notes are 
                        [ rdfs:label "Bandpass II" ; rdf:value 4 ] ,
                        [ rdfs:label "Notch" ; rdf:value 5 ] ,
                        [ rdfs:label "24 dB Lowpass I" ; rdf:value 6 ] ,
-                       [ rdfs:label "24 dB Lowpass II" ; rdf:value 7 ] ;
+                       [ rdfs:label "24 dB Lowpass II" ; rdf:value 7 ] ,
+                       [ rdfs:label "Moog 24 dB" ; rdf:value 8 ] ;
         pg:group <https://mod.audio/plugins/gsynth-flexible#group-vcf> ;
     ] , [
         a lv2:ControlPort, lv2:InputPort ;
@@ -465,8 +466,49 @@ Turn Sensitivity down if the synth reacts to string noise, up if soft notes are 
         lv2:maximum 1.0 ;
         pg:group <https://mod.audio/plugins/gsynth-flexible#group-fx> ;
     ] , [
-        a lv2:ControlPort, lv2:OutputPort ;
+        a lv2:ControlPort, lv2:InputPort ;
         lv2:index 41 ;
+        lv2:symbol "hpf" ;
+        lv2:name "Moog HPF" ;
+        lv2:default 0 ;
+        lv2:minimum 0 ;
+        lv2:maximum 1 ;
+        lv2:portProperty lv2:integer, lv2:toggled ;
+        pg:group <https://mod.audio/plugins/gsynth-flexible#group-vcf> ;
+    ] , [
+        a lv2:ControlPort, lv2:InputPort ;
+        lv2:index 42 ;
+        lv2:symbol "hpf_freq" ;
+        lv2:name "HPF Freq" ;
+        lv2:default 150.0 ;
+        lv2:minimum 20.0 ;
+        lv2:maximum 2000.0 ;
+        lv2:portProperty pprop:logarithmic ;
+        units:unit units:hz ;
+        pg:group <https://mod.audio/plugins/gsynth-flexible#group-vcf> ;
+    ] , [
+        a lv2:ControlPort, lv2:InputPort ;
+        lv2:index 43 ;
+        lv2:symbol "hpf_drive" ;
+        lv2:name "HPF Drive" ;
+        lv2:default 0.0 ;
+        lv2:minimum -24.0 ;
+        lv2:maximum 10.0 ;
+        units:unit units:db ;
+        pg:group <https://mod.audio/plugins/gsynth-flexible#group-vcf> ;
+    ] , [
+        a lv2:ControlPort, lv2:InputPort ;
+        lv2:index 44 ;
+        lv2:symbol "dyn_drive" ;
+        lv2:name "DYN>Drive" ;
+        lv2:default 0.0 ;
+        lv2:minimum 0.0 ;
+        lv2:maximum 24.0 ;
+        units:unit units:db ;
+        pg:group <https://mod.audio/plugins/gsynth-flexible#group-vcf> ;
+    ] , [
+        a lv2:ControlPort, lv2:OutputPort ;
+        lv2:index 45 ;
         lv2:symbol "detected_pitch" ;
         lv2:name "Detected Pitch" ;
         lv2:default 0.0 ;

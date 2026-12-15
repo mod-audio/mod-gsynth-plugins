@@ -18,3 +18,8 @@ sensitivity 50.0 0.1 100.0
 tracking 0.0 0.0 2.0
 dry_thru_fx 0.0 0.0 1.0
 octave 0.0 -2.0 2.0
+filter_model 0.0 0.0 1.0
+hpf 0.0 0.0 1.0
+hpf_freq 150.0 20.0 2000.0
+hpf_drive 0.0 -24.0 10.0
+dyn_drive 0.0 0.0 24.0

@@ -5,7 +5,7 @@ the notes you play into a synth voice, with the pedalboard's whole signal chain 
 
 | Folder | Plugin | URI |
 | --- | --- | --- |
-| `mod-gsynth/` | GSynth | `https://mod.audio/plugins/gsynth` |
+| `mod-gsynth/` | GSynth Minimal | `https://mod.audio/plugins/gsynth` |
 | `mod-gsynth-flexible/` | GSynth Flexible | `https://mod.audio/plugins/gsynth-flexible` |
 | `mod-gsynth-acid-bass/` | GSynth Acid Bass | `https://mod.audio/plugins/gsynth-acid-bass` |
 | `mod-gsynth-minor-dub/` | GSynth Minor Dub | `https://mod.audio/plugins/gsynth-minor-dub` |

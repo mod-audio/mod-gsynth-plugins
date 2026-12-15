@@ -13,9 +13,9 @@ namespace synth {
 using Engine = flexible::Engine;
 using Params = flexible::Params;
 
-enum { kControlCount = 38 };
+enum { kControlCount = 42 };
 
-static const float kDefaults[kControlCount] = { -1.0f, 2.0f, 0.0f, 0.0f, 7.0f, 0.0f, 4.0f, 0.0f, 0.0f, 6.5f, 0.1f, 0.0f, 2.0f, 0.876f, 6.45f, 1.0f, 0.0f, 0.8f, 0.075f, 0.0f, 0.0f, 595.04f, 1.455f, 1.0f, 1.0f, 50.05f, 12.5f, 10.0f, 0.0f, 0.0f, 485.5f, 48.4f, 30.0f, 1.0f, 0.655f, 0.195f, 0.375f, 1.0f };
+static const float kDefaults[kControlCount] = { -1.0f, 2.0f, 0.0f, 0.0f, 7.0f, 0.0f, 4.0f, 0.0f, 0.0f, 6.5f, 0.1f, 0.0f, 2.0f, 0.876f, 6.45f, 1.0f, 0.0f, 0.8f, 0.075f, 0.0f, 0.0f, 595.04f, 1.455f, 1.0f, 1.0f, 50.05f, 12.5f, 10.0f, 0.0f, 0.0f, 485.5f, 48.4f, 30.0f, 1.0f, 0.655f, 0.195f, 0.375f, 1.0f, 0.0f, 150.0f, 0.0f, 0.0f };
 
 static inline void set(float& f, float v) { f = v; }
 static inline void set(int& f, float v) { f = (int)std::lrint(v); }
@@ -68,10 +68,14 @@ static inline void controls(Params& p, const float* c)
     set(p.reverbMix, c[35]);
     set(p.reverbDamping, c[36]);
     set(p.reverbBandwidth, c[37]);
+    set(p.hpf, c[38]);
+    set(p.hpfFreq, c[39]);
+    set(p.hpfDrive, c[40]);
+    set(p.dynDrive, c[41]);
 }
 
-static const float kMinimum[kControlCount] = { -4.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.1f, 0.0f, 0.0f, 0.0f, 0.01f, 0.0f, 0.0f, 0.0f, 0.1f, 0.0f, 0.0f, 0.0f, 0.1f, 0.0f, -2.0f, 0.0f, 0.1f, 0.0f, 0.0f, -20.0f, 0.0f, 20.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f };
-static const float kMaximum[kControlCount] = { 4.0f, 6.0f, 1.0f, 6.0f, 12.0f, 6.0f, 12.0f, 1.0f, 5.0f, 10.1f, 1.0f, 7.0f, 10.0f, 1.0f, 10.0f, 2.0f, 5.0f, 10.1f, 3.0f, 1.0f, 1.0f, 1000.0f, 3.0f, 4.0f, 1.0f, 100.0f, 100.0f, 100.0f, 20.0f, 1.0f, 1000.0f, 110.0f, 100.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f };
+static const float kMinimum[kControlCount] = { -4.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.1f, 0.0f, 0.0f, 0.0f, 0.01f, 0.0f, 0.0f, 0.0f, 0.1f, 0.0f, 0.0f, 0.0f, 0.1f, 0.0f, -2.0f, 0.0f, 0.1f, 0.0f, 0.0f, -20.0f, 0.0f, 20.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 20.0f, -24.0f, 0.0f };
+static const float kMaximum[kControlCount] = { 4.0f, 6.0f, 1.0f, 6.0f, 12.0f, 6.0f, 12.0f, 1.0f, 5.0f, 10.1f, 1.0f, 8.0f, 10.0f, 1.0f, 10.0f, 2.0f, 5.0f, 10.1f, 3.0f, 1.0f, 1.0f, 1000.0f, 3.0f, 4.0f, 1.0f, 100.0f, 100.0f, 100.0f, 20.0f, 1.0f, 1000.0f, 110.0f, 100.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 2000.0f, 10.0f, 24.0f };
 
 } // namespace synth
 } // namespace gsynth

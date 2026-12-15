@@ -36,6 +36,7 @@
 #include "../blocks/invada_compressor.h"
 #include "../blocks/mod_cv.h"
 #include "../blocks/pitch_tracker.h"
+#include "../blocks/fomp_moog.h"
 #include "../blocks/x42_fil4.h"
 
 namespace gsynth {
@@ -98,6 +99,13 @@ struct Params {
     int   tracking = 0;             // 0 five-string bass, 1 four-string bass, 2 guitar
     bool  dryThruFx = false;
     int   octave = 0;
+    // experiment: low-pass model, 0 AMS 24 dB, 1 Moog (fomp, Fons Adriaensen)
+    int   filterModel = 0;
+    // Moog HPF ahead of the low-pass (fomp, Fons Adriaensen), off by default
+    bool  hpf = false;
+    float hpfFreq = 150.f;          // Hz
+    float hpfDrive = 0.f;           // dB into the filter (its output is trimmed back by the same)
+    float dynDrive = 0.f;           // dB more drive at a firm pick (picking dynamics)
 };
 
 class Engine {
@@ -137,6 +145,8 @@ public:
         main = sub = voice1 = voice2 = AmsVco3();
         lfo.setup(sr);
         vcf.setup(sr);
+        moogLp.setup(sr);
+        moogHp.setup(sr);
         chorus.reset();
         const Params p;
         sMix.setup(sr, 10.f, p.mix);         sSub.setup(sr, 10.f, p.subMix);
@@ -246,7 +256,14 @@ public:
             const double hz = AmsVcf::cutoffHz(sCutoff.process(p.cutoff), keySlew.process(trk.cvPitch) * fixed::kKeyTrack,
                                                5.f, octaves, 0.f, 0.f);
             const float q = std::fmin(fixed::kMaxReso, sReso.process(p.resonance));
-            s = vcf.process(AmsVcf::Lowpass24I, s * (1.f + fixed::kResoMakeUp * q), hz, q);
+            if (p.hpf) {
+                const float drive = p.hpfDrive + p.dynDrive * dyn * (1.f / fixed::kFixedLevelVolts);
+                s = moogHp.process(s, p.hpfFreq, drive, -drive);
+            }
+            if (p.filterModel == 1)
+                s = moogLp.process(s * (1.f + fixed::kResoMakeUp * q), (float)hz, q);
+            else
+                s = vcf.process(AmsVcf::Lowpass24I, s * (1.f + fixed::kResoMakeUp * q), hz, q);
 
             // amplifier
             s *= level * 0.2f * fixed::kVcaOutputLevel * fixed::kMakeUp;
@@ -285,6 +302,8 @@ private:
     WhiteNoise noise;
     AmsLfo2 lfo;
     AmsVcf vcf;
+    MoogLowPass moogLp;
+    MoogHighPass moogHp;
     StereoChorus chorus;
     Smooth sMix, sSub, sVoice, sNoise, sCutoff, sReso, sAmount, sMod, sBlend, sComp, sGain, sThru;
 };

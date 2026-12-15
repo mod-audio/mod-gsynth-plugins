@@ -27,7 +27,7 @@ LV2 plugin, `https://mod.audio/plugins/gsynth`. One audio input, stereo output.
 | Reverb Decay | float | 0.0..1.0 | 0.5 |
 | Level | float | -20.0..20.0 | 0.0 |
 
-Presets: Init, Sub Bass, Square Lead, Ambient Saw.
+Presets: Init, Sub Bass, Square Lead, Ambient Saw, Pluck Bass, Soft Sine, Bright Saw, Hollow Lead.
 
 ## Where it comes from
 

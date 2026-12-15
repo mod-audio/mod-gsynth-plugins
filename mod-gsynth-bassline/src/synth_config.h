@@ -13,9 +13,9 @@ namespace synth {
 using Engine = bassline::Engine;
 using Params = bassline::Params;
 
-enum { kControlCount = 20 };
+enum { kControlCount = 25 };
 
-static const float kDefaults[kControlCount] = { 1.0f, 0.0f, 1.0f, 0.3f, 4.0f, 0.4f, 0.35f, 0.0f, 0.5f, 0.0f, 0.6f, 0.0f, 0.0f, 0.0f, 0.7f, 0.0f, 50.0f, 0.0f, 0.0f, 0.0f };
+static const float kDefaults[kControlCount] = { 1.0f, 0.0f, 1.0f, 0.3f, 4.0f, 0.4f, 0.35f, 0.0f, 0.5f, 0.0f, 0.6f, 0.0f, 0.0f, 0.0f, 0.7f, 0.0f, 50.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 150.0f, 0.0f, 0.0f };
 
 static inline void set(float& f, float v) { f = v; }
 static inline void set(int& f, float v) { f = (int)std::lrint(v); }
@@ -50,10 +50,15 @@ static inline void controls(Params& p, const float* c)
     set(p.tracking, c[17]);
     set(p.dryThruFx, c[18]);
     set(p.octave, c[19]);
+    set(p.filterModel, c[20]);
+    set(p.hpf, c[21]);
+    set(p.hpfFreq, c[22]);
+    set(p.hpfDrive, c[23]);
+    set(p.dynDrive, c[24]);
 }
 
-static const float kMinimum[kControlCount] = { 0.0f, 0.0f, 0.0f, 0.0f, 0.5f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, -1.0f, 0.0f, 0.0f, 0.0f, 0.0f, -18.0f, 0.1f, 0.0f, 0.0f, -2.0f };
-static const float kMaximum[kControlCount] = { 2.0f, 1.0f, 1.0f, 1.0f, 9.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 18.0f, 100.0f, 2.0f, 1.0f, 2.0f };
+static const float kMinimum[kControlCount] = { 0.0f, 0.0f, 0.0f, 0.0f, 0.5f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, -1.0f, 0.0f, 0.0f, 0.0f, 0.0f, -18.0f, 0.1f, 0.0f, 0.0f, -2.0f, 0.0f, 0.0f, 20.0f, -24.0f, 0.0f };
+static const float kMaximum[kControlCount] = { 2.0f, 1.0f, 1.0f, 1.0f, 9.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 18.0f, 100.0f, 2.0f, 1.0f, 2.0f, 1.0f, 1.0f, 2000.0f, 10.0f, 24.0f };
 
 } // namespace synth
 } // namespace gsynth
