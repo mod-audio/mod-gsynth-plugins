@@ -9,4 +9,6 @@
         modgui:thumbnail <modgui/thumbnail.png> ;
         modgui:brand "MOD" ;
         modgui:label "GSynth Flex" ;
+        modgui:documentation <modgui/manual.html> ;
+        modgui:discussionURL <https://forum.mod.audio/t/13688> ;
     ] .
