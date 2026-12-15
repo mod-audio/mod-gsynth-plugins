@@ -34,6 +34,7 @@
 #include "../blocks/invada_compressor.h"
 #include "../blocks/mod_cv.h"
 #include "../blocks/pitch_tracker.h"
+#include "../blocks/fomp_moog.h"
 #include "../blocks/shiro_modulay.h"
 #include "../blocks/x42_fil4.h"
 
@@ -57,6 +58,9 @@ namespace fixed {
     constexpr int   kVco23Wave = AmsVco3::Sawtooth;
     constexpr float kVco23TrimDb = -5.f;                            // MOD Gain, switched in with VCO 2+3
     constexpr float kVcfExpFmGain = 2.34375f, kVcfLinFmGain = 1.f;
+    constexpr int   kVcfMoog = 8;                                   // VCF Type past AMS's eight: fomp Moog Low-Pass 4, 24 dB
+    constexpr float kMoogMakeUp = 2.9f;                            // x (1 + 2.9 r): level with AMS within 1.5 LU (r 0.4 .. 0.876)
+    constexpr float kFirmPickVolts = 6.f;                           // what the dynamic chain gives a firm note
     constexpr float kSweepUpCv = 10.f, kSweepDownCv = -20.f;        // Control to CV 10 V; and the same through x -2
     constexpr float kVcaOutputLevel = 0.240166f;
     constexpr float kPostHpFreq = 30.f, kPostHpQ = 0.7f, kPostLpFreq = 8000.f, kPostLpQ = 0.91875f;
@@ -101,6 +105,11 @@ struct Params {
     float delayTimeMs = 485.5f, delayRepeats = 48.4f, delayMix = 30.f;
     bool  reverb = true;
     float reverbDecay = 0.655f, reverbMix = 0.195f, reverbDamping = 0.375f, reverbBandwidth = 1.f;
+    // Moog HPF ahead of the VCF (fomp, Fons Adriaensen), off by default
+    bool  hpf = false;
+    float hpfFreq = 150.f;          // Hz
+    float hpfDrive = 0.f;           // dB into the filter (its output is trimmed back by the same)
+    float dynDrive = 0.f;           // dB more drive at a firm pick (picking dynamics)
 };
 
 class Engine {
@@ -134,6 +143,8 @@ public:
         lfoVco.setup(sr);
         lfoVcf.setup(sr);
         vcf.setup(sr);
+        moogLp.setup(sr);
+        moogHp.setup(sr);
         delay.reset();
         plate.reset();
         const Params p;
@@ -203,7 +214,17 @@ public:
             const double hz = AmsVcf::cutoffHz(sFreq.process(p.vcfFreq), keyCv, fixed::kVcfExpFmGain,
                                                sweepSlew.process(sweepTarget), fixed::kVcfLinFmGain,
                                                env * sDynVcf.process(boosterCoef(p.dynVcf)));
-            s = vcf.process(p.vcfType, s, hz, sReso.process(p.vcfReso));
+            if (p.hpf) {
+                const float drive = p.hpfDrive + p.dynDrive * env * (1.f / fixed::kFirmPickVolts);
+                s = moogHp.process(s, p.hpfFreq, drive, -drive);
+            }
+            if (p.vcfType == fixed::kVcfMoog) {
+                // the ladder's passband falls as resonance rises; give it back after the filter, so the drive stays Fons's
+                const float r = sReso.process(p.vcfReso);
+                s = moogLp.process(s, (float)hz, r) * (1.f + fixed::kMoogMakeUp * r);
+            }
+            else
+                s = vcf.process(p.vcfType, s, hz, sReso.process(p.vcfReso));
 
             // amplifier
             s *= (env * sDynVca.process(p.dynVca) + note * sFixVca.process(boosterCoef(p.fixVca))) * 0.2f * fixed::kVcaOutputLevel;
@@ -240,6 +261,8 @@ private:
     AmsVco3 vco1, vco2, vco3;
     AmsLfo2 lfoVco, lfoVcf;
     AmsVcf vcf;
+    MoogLowPass moogLp;
+    MoogHighPass moogHp;
     ShiroModulay delay;
     CapsPlate plate;
     Smooth sFreq, sReso, sDynVcf, sKeyVcf, sLfoVcf, sLfoVco, sFixVca, sDynVca, sVco23, sDelay, sMix, sSend, sDecay, sLevel;

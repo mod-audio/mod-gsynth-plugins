@@ -21,3 +21,15 @@
 
 <https://mod.audio/plugins/gsynth#preset-ambient-saw>
     a pset:Preset ; lv2:appliesTo <https://mod.audio/plugins/gsynth> ; rdfs:label "Ambient Saw" ; rdfs:seeAlso <presets.ttl> .
+
+<https://mod.audio/plugins/gsynth#preset-pluck-bass>
+    a pset:Preset ; lv2:appliesTo <https://mod.audio/plugins/gsynth> ; rdfs:label "Pluck Bass" ; rdfs:seeAlso <presets.ttl> .
+
+<https://mod.audio/plugins/gsynth#preset-soft-sine>
+    a pset:Preset ; lv2:appliesTo <https://mod.audio/plugins/gsynth> ; rdfs:label "Soft Sine" ; rdfs:seeAlso <presets.ttl> .
+
+<https://mod.audio/plugins/gsynth#preset-bright-saw>
+    a pset:Preset ; lv2:appliesTo <https://mod.audio/plugins/gsynth> ; rdfs:label "Bright Saw" ; rdfs:seeAlso <presets.ttl> .
+
+<https://mod.audio/plugins/gsynth#preset-hollow-lead>
+    a pset:Preset ; lv2:appliesTo <https://mod.audio/plugins/gsynth> ; rdfs:label "Hollow Lead" ; rdfs:seeAlso <presets.ttl> .

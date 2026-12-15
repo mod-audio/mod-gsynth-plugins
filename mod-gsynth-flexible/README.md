@@ -27,7 +27,7 @@ LV2 plugin, `https://mod.audio/plugins/gsynth-flexible`. One audio input, stereo
 | LFO>VCO Wave | enum | 0..5 | 0 |
 | LFO>VCO Rate | float | 0.1..10.1 | 6.5 |
 | LFO>VCO | float | 0.0..1.0 | 0.1 |
-| VCF Type | enum | 0..7 | 0 |
+| VCF Type | enum | 0..8 | 0 |
 | VCF Freq | float | 0.0..10.0 | 2.0 |
 | VCF Resonance | float | 0.01..1.0 | 0.876 |
 | DYN>VCF | float | 0.0..10.0 | 6.45 |
@@ -54,8 +54,12 @@ LV2 plugin, `https://mod.audio/plugins/gsynth-flexible`. One audio input, stereo
 | Reverb Mix | float | 0.0..1.0 | 0.195 |
 | Reverb Damping | float | 0.0..1.0 | 0.375 |
 | Reverb Bandwidth | float | 0.0..1.0 | 1.0 |
+| Moog HPF | toggle | 0..1 | 0 |
+| HPF Freq | float | 20.0..2000.0 | 150.0 |
+| HPF Drive | float | -24.0..10.0 | 0.0 |
+| DYN>Drive | float | 0.0..24.0 | 0.0 |
 
-Presets: Acid Saw Bass, Acid Square Bass, +4 and +5, Minor Dub, Octave Lead, Vibro Lead.
+Presets: Acid Saw Bass, Acid Square Bass, +4 and +5, Minor Dub, Deep Dub, Wide Space, Octave Lead, Vibro Lead, Moog Bass, Moog Squelch, Fat Fifths, Driven Lead, Bite Bass, Ladder Pad, Thin Wah, Moog Vibrato.
 
 ## Where it comes from
 
@@ -68,6 +72,7 @@ plus a few written for this project:
 | --- | --- | --- |
 | AMS VCO3, VCF, VCA and LFO2 | Matthias Nagorni, Aurelien Leblond (ams-lv2) | GPL-2.0 |
 | CAPS Plate reverb | Tim Goetze | GPL-3.0-or-later |
+| Moog ladder low-pass and high-pass (MCP plugins, LV2 port fomp) | Fons Adriaensen; David Robillard (fomp) | GPL-2.0-or-later |
 | Invada Compressor | Fraser Stuart | GPL-2.0-or-later |
 | MOD CV utilities | MOD Devices | GPL-2.0-or-later |
 | AudioToCV Pitch, on aubio's yinfast | Bram Giesen, falkTX; Paul Brossier (aubio) | GPL-3.0-or-later |

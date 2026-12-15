@@ -25,7 +25,12 @@
     lv2:port [ lv2:symbol "sensitivity" ; pset:value 50.0 ] ;
     lv2:port [ lv2:symbol "tracking" ; pset:value 0.0 ] ;
     lv2:port [ lv2:symbol "dry_thru_fx" ; pset:value 0.0 ] ;
-    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] .
+    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "filter_model" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "hpf" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "hpf_freq" ; pset:value 150.0 ] ;
+    lv2:port [ lv2:symbol "hpf_drive" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "dyn_drive" ; pset:value 0.0 ] .
 
 <https://mod.audio/plugins/gsynth-bassline#preset-funky-drop>
     a pset:Preset ;
@@ -50,7 +55,12 @@
     lv2:port [ lv2:symbol "sensitivity" ; pset:value 50.0 ] ;
     lv2:port [ lv2:symbol "tracking" ; pset:value 0.0 ] ;
     lv2:port [ lv2:symbol "dry_thru_fx" ; pset:value 0.0 ] ;
-    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] .
+    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "filter_model" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "hpf" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "hpf_freq" ; pset:value 150.0 ] ;
+    lv2:port [ lv2:symbol "hpf_drive" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "dyn_drive" ; pset:value 0.0 ] .
 
 <https://mod.audio/plugins/gsynth-bassline#preset-reso-funk>
     a pset:Preset ;
@@ -75,7 +85,12 @@
     lv2:port [ lv2:symbol "sensitivity" ; pset:value 50.0 ] ;
     lv2:port [ lv2:symbol "tracking" ; pset:value 0.0 ] ;
     lv2:port [ lv2:symbol "dry_thru_fx" ; pset:value 0.0 ] ;
-    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] .
+    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "filter_model" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "hpf" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "hpf_freq" ; pset:value 150.0 ] ;
+    lv2:port [ lv2:symbol "hpf_drive" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "dyn_drive" ; pset:value 0.0 ] .
 
 <https://mod.audio/plugins/gsynth-bassline#preset-wide-open>
     a pset:Preset ;
@@ -100,7 +115,12 @@
     lv2:port [ lv2:symbol "sensitivity" ; pset:value 50.0 ] ;
     lv2:port [ lv2:symbol "tracking" ; pset:value 0.0 ] ;
     lv2:port [ lv2:symbol "dry_thru_fx" ; pset:value 0.0 ] ;
-    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] .
+    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "filter_model" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "hpf" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "hpf_freq" ; pset:value 150.0 ] ;
+    lv2:port [ lv2:symbol "hpf_drive" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "dyn_drive" ; pset:value 0.0 ] .
 
 <https://mod.audio/plugins/gsynth-bassline#preset-chorus-octave>
     a pset:Preset ;
@@ -125,7 +145,12 @@
     lv2:port [ lv2:symbol "sensitivity" ; pset:value 50.0 ] ;
     lv2:port [ lv2:symbol "tracking" ; pset:value 0.0 ] ;
     lv2:port [ lv2:symbol "dry_thru_fx" ; pset:value 0.0 ] ;
-    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] .
+    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "filter_model" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "hpf" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "hpf_freq" ; pset:value 150.0 ] ;
+    lv2:port [ lv2:symbol "hpf_drive" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "dyn_drive" ; pset:value 0.0 ] .
 
 <https://mod.audio/plugins/gsynth-bassline#preset-dark-drive>
     a pset:Preset ;
@@ -150,7 +175,12 @@
     lv2:port [ lv2:symbol "sensitivity" ; pset:value 50.0 ] ;
     lv2:port [ lv2:symbol "tracking" ; pset:value 0.0 ] ;
     lv2:port [ lv2:symbol "dry_thru_fx" ; pset:value 0.0 ] ;
-    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] .
+    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "filter_model" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "hpf" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "hpf_freq" ; pset:value 150.0 ] ;
+    lv2:port [ lv2:symbol "hpf_drive" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "dyn_drive" ; pset:value 0.0 ] .
 
 <https://mod.audio/plugins/gsynth-bassline#preset-industrial>
     a pset:Preset ;
@@ -175,7 +205,12 @@
     lv2:port [ lv2:symbol "sensitivity" ; pset:value 50.0 ] ;
     lv2:port [ lv2:symbol "tracking" ; pset:value 0.0 ] ;
     lv2:port [ lv2:symbol "dry_thru_fx" ; pset:value 0.0 ] ;
-    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] .
+    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "filter_model" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "hpf" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "hpf_freq" ; pset:value 150.0 ] ;
+    lv2:port [ lv2:symbol "hpf_drive" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "dyn_drive" ; pset:value 0.0 ] .
 
 <https://mod.audio/plugins/gsynth-bassline#preset-sidechain>
     a pset:Preset ;
@@ -200,4 +235,249 @@
     lv2:port [ lv2:symbol "sensitivity" ; pset:value 50.0 ] ;
     lv2:port [ lv2:symbol "tracking" ; pset:value 0.0 ] ;
     lv2:port [ lv2:symbol "dry_thru_fx" ; pset:value 0.0 ] ;
-    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] .
+    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "filter_model" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "hpf" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "hpf_freq" ; pset:value 150.0 ] ;
+    lv2:port [ lv2:symbol "hpf_drive" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "dyn_drive" ; pset:value 0.0 ] .
+
+<https://mod.audio/plugins/gsynth-bassline#preset-moog-sub>
+    a pset:Preset ;
+    lv2:appliesTo <https://mod.audio/plugins/gsynth-bassline> ;
+    rdfs:label "Moog Sub" ;
+    lv2:port [ lv2:symbol "shape" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "voice" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "mix" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "sub_mix" ; pset:value 0.6 ] ;
+    lv2:port [ lv2:symbol "cutoff" ; pset:value 3.2 ] ;
+    lv2:port [ lv2:symbol "resonance" ; pset:value 0.35 ] ;
+    lv2:port [ lv2:symbol "envelope" ; pset:value 0.3 ] ;
+    lv2:port [ lv2:symbol "mod" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "voice_mix" ; pset:value 0.5 ] ;
+    lv2:port [ lv2:symbol "noise_mix" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "env_amount" ; pset:value 0.5 ] ;
+    lv2:port [ lv2:symbol "glide" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "amp_attack" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "mod_blend" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "compression" ; pset:value 0.8 ] ;
+    lv2:port [ lv2:symbol "gain" ; pset:value 3.0 ] ;
+    lv2:port [ lv2:symbol "sensitivity" ; pset:value 50.0 ] ;
+    lv2:port [ lv2:symbol "tracking" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "dry_thru_fx" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "filter_model" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "hpf" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "hpf_freq" ; pset:value 150.0 ] ;
+    lv2:port [ lv2:symbol "hpf_drive" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "dyn_drive" ; pset:value 0.0 ] .
+
+<https://mod.audio/plugins/gsynth-bassline#preset-moog-pluck>
+    a pset:Preset ;
+    lv2:appliesTo <https://mod.audio/plugins/gsynth-bassline> ;
+    rdfs:label "Moog Pluck" ;
+    lv2:port [ lv2:symbol "shape" ; pset:value 2.0 ] ;
+    lv2:port [ lv2:symbol "voice" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "mix" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "sub_mix" ; pset:value 0.3 ] ;
+    lv2:port [ lv2:symbol "cutoff" ; pset:value 2.4 ] ;
+    lv2:port [ lv2:symbol "resonance" ; pset:value 0.6 ] ;
+    lv2:port [ lv2:symbol "envelope" ; pset:value 0.15 ] ;
+    lv2:port [ lv2:symbol "mod" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "voice_mix" ; pset:value 0.5 ] ;
+    lv2:port [ lv2:symbol "noise_mix" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "env_amount" ; pset:value 0.9 ] ;
+    lv2:port [ lv2:symbol "glide" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "amp_attack" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "mod_blend" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "compression" ; pset:value 0.7 ] ;
+    lv2:port [ lv2:symbol "gain" ; pset:value 0.5 ] ;
+    lv2:port [ lv2:symbol "sensitivity" ; pset:value 50.0 ] ;
+    lv2:port [ lv2:symbol "tracking" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "dry_thru_fx" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "filter_model" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "hpf" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "hpf_freq" ; pset:value 150.0 ] ;
+    lv2:port [ lv2:symbol "hpf_drive" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "dyn_drive" ; pset:value 0.0 ] .
+
+<https://mod.audio/plugins/gsynth-bassline#preset-ladder-growl>
+    a pset:Preset ;
+    lv2:appliesTo <https://mod.audio/plugins/gsynth-bassline> ;
+    rdfs:label "Ladder Growl" ;
+    lv2:port [ lv2:symbol "shape" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "voice" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "mix" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "sub_mix" ; pset:value 0.4 ] ;
+    lv2:port [ lv2:symbol "cutoff" ; pset:value 3.5 ] ;
+    lv2:port [ lv2:symbol "resonance" ; pset:value 0.55 ] ;
+    lv2:port [ lv2:symbol "envelope" ; pset:value 0.35 ] ;
+    lv2:port [ lv2:symbol "mod" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "voice_mix" ; pset:value 0.5 ] ;
+    lv2:port [ lv2:symbol "noise_mix" ; pset:value 0.03 ] ;
+    lv2:port [ lv2:symbol "env_amount" ; pset:value 0.6 ] ;
+    lv2:port [ lv2:symbol "glide" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "amp_attack" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "mod_blend" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "compression" ; pset:value 0.8 ] ;
+    lv2:port [ lv2:symbol "gain" ; pset:value 6.0 ] ;
+    lv2:port [ lv2:symbol "sensitivity" ; pset:value 50.0 ] ;
+    lv2:port [ lv2:symbol "tracking" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "dry_thru_fx" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "filter_model" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "hpf" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "hpf_freq" ; pset:value 90.0 ] ;
+    lv2:port [ lv2:symbol "hpf_drive" ; pset:value 6.0 ] ;
+    lv2:port [ lv2:symbol "dyn_drive" ; pset:value 12.0 ] .
+
+<https://mod.audio/plugins/gsynth-bassline#preset-picked-bite>
+    a pset:Preset ;
+    lv2:appliesTo <https://mod.audio/plugins/gsynth-bassline> ;
+    rdfs:label "Picked Bite" ;
+    lv2:port [ lv2:symbol "shape" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "voice" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "mix" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "sub_mix" ; pset:value 0.3 ] ;
+    lv2:port [ lv2:symbol "cutoff" ; pset:value 4.5 ] ;
+    lv2:port [ lv2:symbol "resonance" ; pset:value 0.3 ] ;
+    lv2:port [ lv2:symbol "envelope" ; pset:value 0.2 ] ;
+    lv2:port [ lv2:symbol "mod" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "voice_mix" ; pset:value 0.5 ] ;
+    lv2:port [ lv2:symbol "noise_mix" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "env_amount" ; pset:value 0.5 ] ;
+    lv2:port [ lv2:symbol "glide" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "amp_attack" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "mod_blend" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "compression" ; pset:value 0.5 ] ;
+    lv2:port [ lv2:symbol "gain" ; pset:value 9.5 ] ;
+    lv2:port [ lv2:symbol "sensitivity" ; pset:value 50.0 ] ;
+    lv2:port [ lv2:symbol "tracking" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "dry_thru_fx" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "filter_model" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "hpf" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "hpf_freq" ; pset:value 140.0 ] ;
+    lv2:port [ lv2:symbol "hpf_drive" ; pset:value 2.0 ] ;
+    lv2:port [ lv2:symbol "dyn_drive" ; pset:value 20.0 ] .
+
+<https://mod.audio/plugins/gsynth-bassline#preset-moog-wobble>
+    a pset:Preset ;
+    lv2:appliesTo <https://mod.audio/plugins/gsynth-bassline> ;
+    rdfs:label "Moog Wobble" ;
+    lv2:port [ lv2:symbol "shape" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "voice" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "mix" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "sub_mix" ; pset:value 0.5 ] ;
+    lv2:port [ lv2:symbol "cutoff" ; pset:value 3.0 ] ;
+    lv2:port [ lv2:symbol "resonance" ; pset:value 0.7 ] ;
+    lv2:port [ lv2:symbol "envelope" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "mod" ; pset:value 0.6 ] ;
+    lv2:port [ lv2:symbol "voice_mix" ; pset:value 0.5 ] ;
+    lv2:port [ lv2:symbol "noise_mix" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "env_amount" ; pset:value 0.6 ] ;
+    lv2:port [ lv2:symbol "glide" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "amp_attack" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "mod_blend" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "compression" ; pset:value 0.9 ] ;
+    lv2:port [ lv2:symbol "gain" ; pset:value 1.5 ] ;
+    lv2:port [ lv2:symbol "sensitivity" ; pset:value 50.0 ] ;
+    lv2:port [ lv2:symbol "tracking" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "dry_thru_fx" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "filter_model" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "hpf" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "hpf_freq" ; pset:value 150.0 ] ;
+    lv2:port [ lv2:symbol "hpf_drive" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "dyn_drive" ; pset:value 0.0 ] .
+
+<https://mod.audio/plugins/gsynth-bassline#preset-round-moog>
+    a pset:Preset ;
+    lv2:appliesTo <https://mod.audio/plugins/gsynth-bassline> ;
+    rdfs:label "Round Moog" ;
+    lv2:port [ lv2:symbol "shape" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "voice" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "mix" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "sub_mix" ; pset:value 0.5 ] ;
+    lv2:port [ lv2:symbol "cutoff" ; pset:value 2.6 ] ;
+    lv2:port [ lv2:symbol "resonance" ; pset:value 0.2 ] ;
+    lv2:port [ lv2:symbol "envelope" ; pset:value 0.25 ] ;
+    lv2:port [ lv2:symbol "mod" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "voice_mix" ; pset:value 0.5 ] ;
+    lv2:port [ lv2:symbol "noise_mix" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "env_amount" ; pset:value 0.3 ] ;
+    lv2:port [ lv2:symbol "glide" ; pset:value 0.1 ] ;
+    lv2:port [ lv2:symbol "amp_attack" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "mod_blend" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "compression" ; pset:value 0.9 ] ;
+    lv2:port [ lv2:symbol "gain" ; pset:value 4.5 ] ;
+    lv2:port [ lv2:symbol "sensitivity" ; pset:value 50.0 ] ;
+    lv2:port [ lv2:symbol "tracking" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "dry_thru_fx" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "filter_model" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "hpf" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "hpf_freq" ; pset:value 150.0 ] ;
+    lv2:port [ lv2:symbol "hpf_drive" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "dyn_drive" ; pset:value 0.0 ] .
+
+<https://mod.audio/plugins/gsynth-bassline#preset-acid-ladder>
+    a pset:Preset ;
+    lv2:appliesTo <https://mod.audio/plugins/gsynth-bassline> ;
+    rdfs:label "Acid Ladder" ;
+    lv2:port [ lv2:symbol "shape" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "voice" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "mix" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "sub_mix" ; pset:value 0.1 ] ;
+    lv2:port [ lv2:symbol "cutoff" ; pset:value 2.0 ] ;
+    lv2:port [ lv2:symbol "resonance" ; pset:value 0.85 ] ;
+    lv2:port [ lv2:symbol "envelope" ; pset:value 0.25 ] ;
+    lv2:port [ lv2:symbol "mod" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "voice_mix" ; pset:value 0.5 ] ;
+    lv2:port [ lv2:symbol "noise_mix" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "env_amount" ; pset:value 0.95 ] ;
+    lv2:port [ lv2:symbol "glide" ; pset:value 0.2 ] ;
+    lv2:port [ lv2:symbol "amp_attack" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "mod_blend" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "compression" ; pset:value 0.7 ] ;
+    lv2:port [ lv2:symbol "gain" ; pset:value 0.5 ] ;
+    lv2:port [ lv2:symbol "sensitivity" ; pset:value 50.0 ] ;
+    lv2:port [ lv2:symbol "tracking" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "dry_thru_fx" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "filter_model" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "hpf" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "hpf_freq" ; pset:value 150.0 ] ;
+    lv2:port [ lv2:symbol "hpf_drive" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "dyn_drive" ; pset:value 0.0 ] .
+
+<https://mod.audio/plugins/gsynth-bassline#preset-fuzz-octaves>
+    a pset:Preset ;
+    lv2:appliesTo <https://mod.audio/plugins/gsynth-bassline> ;
+    rdfs:label "Fuzz Octaves" ;
+    lv2:port [ lv2:symbol "shape" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "voice" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "mix" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "sub_mix" ; pset:value 0.3 ] ;
+    lv2:port [ lv2:symbol "cutoff" ; pset:value 5.5 ] ;
+    lv2:port [ lv2:symbol "resonance" ; pset:value 0.3 ] ;
+    lv2:port [ lv2:symbol "envelope" ; pset:value 0.2 ] ;
+    lv2:port [ lv2:symbol "mod" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "voice_mix" ; pset:value 0.5 ] ;
+    lv2:port [ lv2:symbol "noise_mix" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "env_amount" ; pset:value 0.4 ] ;
+    lv2:port [ lv2:symbol "glide" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "amp_attack" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "mod_blend" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "compression" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "gain" ; pset:value 5.0 ] ;
+    lv2:port [ lv2:symbol "sensitivity" ; pset:value 50.0 ] ;
+    lv2:port [ lv2:symbol "tracking" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "dry_thru_fx" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "octave" ; pset:value 0.0 ] ;
+    lv2:port [ lv2:symbol "filter_model" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "hpf" ; pset:value 1.0 ] ;
+    lv2:port [ lv2:symbol "hpf_freq" ; pset:value 200.0 ] ;
+    lv2:port [ lv2:symbol "hpf_drive" ; pset:value 10.0 ] ;
+    lv2:port [ lv2:symbol "dyn_drive" ; pset:value 6.0 ] .

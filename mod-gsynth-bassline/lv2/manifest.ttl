@@ -33,3 +33,27 @@
 
 <https://mod.audio/plugins/gsynth-bassline#preset-sidechain>
     a pset:Preset ; lv2:appliesTo <https://mod.audio/plugins/gsynth-bassline> ; rdfs:label "Sidechain" ; rdfs:seeAlso <presets.ttl> .
+
+<https://mod.audio/plugins/gsynth-bassline#preset-moog-sub>
+    a pset:Preset ; lv2:appliesTo <https://mod.audio/plugins/gsynth-bassline> ; rdfs:label "Moog Sub" ; rdfs:seeAlso <presets.ttl> .
+
+<https://mod.audio/plugins/gsynth-bassline#preset-moog-pluck>
+    a pset:Preset ; lv2:appliesTo <https://mod.audio/plugins/gsynth-bassline> ; rdfs:label "Moog Pluck" ; rdfs:seeAlso <presets.ttl> .
+
+<https://mod.audio/plugins/gsynth-bassline#preset-ladder-growl>
+    a pset:Preset ; lv2:appliesTo <https://mod.audio/plugins/gsynth-bassline> ; rdfs:label "Ladder Growl" ; rdfs:seeAlso <presets.ttl> .
+
+<https://mod.audio/plugins/gsynth-bassline#preset-picked-bite>
+    a pset:Preset ; lv2:appliesTo <https://mod.audio/plugins/gsynth-bassline> ; rdfs:label "Picked Bite" ; rdfs:seeAlso <presets.ttl> .
+
+<https://mod.audio/plugins/gsynth-bassline#preset-moog-wobble>
+    a pset:Preset ; lv2:appliesTo <https://mod.audio/plugins/gsynth-bassline> ; rdfs:label "Moog Wobble" ; rdfs:seeAlso <presets.ttl> .
+
+<https://mod.audio/plugins/gsynth-bassline#preset-round-moog>
+    a pset:Preset ; lv2:appliesTo <https://mod.audio/plugins/gsynth-bassline> ; rdfs:label "Round Moog" ; rdfs:seeAlso <presets.ttl> .
+
+<https://mod.audio/plugins/gsynth-bassline#preset-acid-ladder>
+    a pset:Preset ; lv2:appliesTo <https://mod.audio/plugins/gsynth-bassline> ; rdfs:label "Acid Ladder" ; rdfs:seeAlso <presets.ttl> .
+
+<https://mod.audio/plugins/gsynth-bassline#preset-fuzz-octaves>
+    a pset:Preset ; lv2:appliesTo <https://mod.audio/plugins/gsynth-bassline> ; rdfs:label "Fuzz Octaves" ; rdfs:seeAlso <presets.ttl> .

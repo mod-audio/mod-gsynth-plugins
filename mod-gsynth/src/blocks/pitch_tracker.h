@@ -52,6 +52,7 @@ struct PitchTracker {
     float cvGate = 0.f;     // 0 or 10
     float pitchHz = 0.f;
     float confidence = 0.f;
+    uint32_t analyses = 0;  // counts finished analyses: a change means the outputs above are a new estimate
 
     /* windowSize and hopSize count decimated samples; hopSize divides windowSize */
     bool init(float sampleRate, uint32_t windowSize = kWindow, uint32_t hopSize = kWindow, uint32_t decimate = 1)
@@ -103,6 +104,7 @@ struct PitchTracker {
             return;
 
         aubio_pitchyinfast_do(yin, window, result);
+        ++analyses;
         float hz = result->data[0] > 0.f ? rate / result->data[0] : 0.f;
         if (aubio_silence_detection(window, kSilenceDb) == 1)
             hz = 0.f;

@@ -8,5 +8,5 @@
         modgui:screenshot <modgui/screenshot.png> ;
         modgui:thumbnail <modgui/thumbnail.png> ;
         modgui:brand "MOD" ;
-        modgui:label "GSynth" ;
+        modgui:label "GSynth Minimal" ;
     ] .
