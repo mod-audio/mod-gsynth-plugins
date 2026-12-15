@@ -1,0 +1,57 @@
+<div class="mod-pedal cvw-mod-guitar-to-cv{{{cns}}}">
+    <div mod-role="drag-handle" class="mod-drag-handle"></div>
+    <div class="mod-light on" mod-role="bypass-light"></div>
+    <div class="mod-switch" mod-role="bypass"></div>
+    <div class="cvw-select mod-enumerated" style="left:30px;top:104px" title="Tracking" mod-role="input-control-port" mod-port-symbol="tracking" mod-widget="custom-select">
+        <div class="cvw-select-value" mod-role="input-control-value" mod-port-symbol="tracking"></div>
+        <div class="mod-enumerated-list">
+            <div mod-role="enumeration-option" mod-port-value="0">GUITAR</div>
+            <div mod-role="enumeration-option" mod-port-value="1">4-STRING BASS</div>
+            <div mod-role="enumeration-option" mod-port-value="2">5-STRING BASS</div>
+        </div>
+    </div>
+    <div class="cvw-ctl cvw-knob cvw-knob-70" style="left:154px;top:86px" title="Sensitivity" mod-role="input-control-port" mod-port-symbol="sensitivity"></div>
+    <div class="cvw-ctl cvw-knob cvw-knob-70" style="left:254px;top:86px" title="Confidence" mod-role="input-control-port" mod-port-symbol="confidence"></div>
+    <div class="cvw-ctl cvw-knob cvw-knob-7" style="left:54px;top:198px" title="Octave" mod-role="input-control-port" mod-port-symbol="octave"></div>
+    <div class="cvw-ctl cvw-knob cvw-knob-25" style="left:154px;top:198px" title="Transpose" mod-role="input-control-port" mod-port-symbol="transpose"></div>
+    <div class="cvw-ctl cvw-knob cvw-knob-70" style="left:254px;top:198px" title="Glide" mod-role="input-control-port" mod-port-symbol="glide"></div>
+    <div class="cvw-ctl cvw-switch" style="left:56px;top:310px" title="Hold Pitch" mod-role="input-control-port" mod-port-symbol="hold_pitch"></div>
+    <div class="cvw-ctl cvw-switch" style="left:56px;top:356px" title="Compress Dynamics" mod-role="input-control-port" mod-port-symbol="compress"></div>
+    <div class="cvw-ctl cvw-knob cvw-knob-70" style="left:154px;top:310px" title="Dynamics Gain" mod-role="input-control-port" mod-port-symbol="dyn_gain"></div>
+    <div class="cvw-ctl cvw-knob cvw-knob-70" style="left:254px;top:310px" title="Dynamics Release" mod-role="input-control-port" mod-port-symbol="dyn_release"></div>
+    <div class="cvw-ctl cvw-switch" style="left:382px;top:266px" title="Retrigger" mod-role="input-control-port" mod-port-symbol="retrigger"></div>
+    <div class="mod-pedal-input">
+        {{#effect.ports.audio.input}}
+        <div class="mod-input mod-input-disconnected" title="{{name}}" mod-role="input-audio-port" mod-port-symbol="{{symbol}}">
+            <div class="mod-pedal-input-image"></div>
+        </div>
+        {{/effect.ports.audio.input}}
+    </div>
+    <div class="mod-pedal-output">
+        {{#effect.ports.audio.output.0}}
+        <div class="mod-output mod-output-disconnected" title="{{name}}" mod-role="output-audio-port" mod-port-symbol="{{symbol}}">
+            <div class="mod-pedal-output-image"></div>
+        </div>
+        {{/effect.ports.audio.output.0}}
+        {{#effect.ports.cv.output.0}}
+        <div class="mod-output mod-output-disconnected" title="{{name}}" mod-role="output-cv-port" mod-port-symbol="{{symbol}}">
+            <div class="mod-pedal-output-image"></div>
+        </div>
+        {{/effect.ports.cv.output.0}}
+        {{#effect.ports.cv.output.1}}
+        <div class="mod-output mod-output-disconnected" title="{{name}}" mod-role="output-cv-port" mod-port-symbol="{{symbol}}">
+            <div class="mod-pedal-output-image"></div>
+        </div>
+        {{/effect.ports.cv.output.1}}
+        {{#effect.ports.cv.output.2}}
+        <div class="mod-output mod-output-disconnected" title="{{name}}" mod-role="output-cv-port" mod-port-symbol="{{symbol}}">
+            <div class="mod-pedal-output-image"></div>
+        </div>
+        {{/effect.ports.cv.output.2}}
+        {{#effect.ports.cv.output.3}}
+        <div class="mod-output mod-output-disconnected" title="{{name}}" mod-role="output-cv-port" mod-port-symbol="{{symbol}}">
+            <div class="mod-pedal-output-image"></div>
+        </div>
+        {{/effect.ports.cv.output.3}}
+    </div>
+</div>

@@ -1,0 +1,219 @@
+@prefix doap:  <http://usefulinc.com/ns/doap#> .
+@prefix foaf:  <http://xmlns.com/foaf/0.1/> .
+@prefix lv2:   <http://lv2plug.in/ns/lv2core#> .
+@prefix mod:   <http://moddevices.com/ns/mod#> .
+@prefix pg:    <http://lv2plug.in/ns/ext/port-groups#> .
+@prefix pprop: <http://lv2plug.in/ns/ext/port-props#> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix units: <http://lv2plug.in/ns/extensions/units#> .
+
+<https://mod.audio/plugins/guitar-to-cv>
+    a lv2:Plugin, mod:ControlVoltagePlugin, doap:Project ;
+
+    doap:name "Guitar-to-CV" ;
+    doap:license <http://opensource.org/licenses/GPL-3.0> ;
+    doap:maintainer [
+        foaf:name "MOD Audio" ;
+        foaf:homepage <https://mod.audio> ;
+    ] ;
+
+    lv2:project <https://mod.audio/plugins/guitar-to-cv> ;
+    lv2:minorVersion 1 ;
+    lv2:microVersion 0 ;
+
+    mod:brand "MOD" ;
+    mod:label "Guitar-to-CV" ;
+
+    rdfs:comment """Plays any CV synth from a guitar or a bass. The tracking half of the GSynth pedalboards in one block: put it first, send its Pitch to an oscillator, its Gate to an envelope or an amplifier, and its Dynamics or Velocity wherever the playing should be felt.
+
+Pitch is 1 V per octave on the scale of Audio to CV Pitch: with Octave at 0, the AMS oscillators play the note you play. Gate is 10 V while a note sounds; a new note without a gap (picked, hammered on, or the same note picked again) drops it for 2 ms so envelopes restart, which Retrigger turns off. Dynamics follows the picking hand, the envelope the GSynth pedalboards use; Velocity holds how hard each note was picked. Thru passes the guitar on unchanged.
+
+Tracking chooses the range: guitar, or four- or five-string bass (slower, reaches low B). Raise Sensitivity for a quiet instrument; raise Confidence if notes come up that were not played.""" ;
+
+    lv2:optionalFeature lv2:hardRTCapable ;
+
+    lv2:port [
+        a lv2:AudioPort, lv2:InputPort ;
+        lv2:index 0 ;
+        lv2:symbol "in" ;
+        lv2:name "Input" ;
+    ] , [
+        a lv2:AudioPort, lv2:OutputPort ;
+        lv2:index 1 ;
+        lv2:symbol "thru" ;
+        lv2:name "Thru" ;
+    ] , [
+        a lv2:CVPort, mod:CVPort, lv2:OutputPort ;
+        lv2:index 2 ;
+        lv2:symbol "pitch" ;
+        lv2:name "Pitch" ;
+        lv2:minimum 0.0 ;
+        lv2:maximum 10.0 ;
+    ] , [
+        a lv2:CVPort, mod:CVPort, lv2:OutputPort ;
+        lv2:index 3 ;
+        lv2:symbol "gate" ;
+        lv2:name "Gate" ;
+        lv2:minimum 0.0 ;
+        lv2:maximum 10.0 ;
+    ] , [
+        a lv2:CVPort, mod:CVPort, lv2:OutputPort ;
+        lv2:index 4 ;
+        lv2:symbol "velocity" ;
+        lv2:name "Velocity" ;
+        lv2:minimum 0.0 ;
+        lv2:maximum 10.0 ;
+    ] , [
+        a lv2:CVPort, mod:CVPort, lv2:OutputPort ;
+        lv2:index 5 ;
+        lv2:symbol "dynamics" ;
+        lv2:name "Dynamics" ;
+        lv2:minimum 0.0 ;
+        lv2:maximum 10.0 ;
+    ] , [
+        a lv2:ControlPort, lv2:InputPort ;
+        lv2:index 6 ;
+        lv2:symbol "tracking" ;
+        lv2:name "Tracking" ;
+        lv2:default 0 ;
+        lv2:minimum 0 ;
+        lv2:maximum 2 ;
+        lv2:portProperty lv2:integer, lv2:enumeration ;
+        lv2:scalePoint [ rdfs:label "Guitar" ; rdf:value 0 ] ,
+                       [ rdfs:label "4-String Bass" ; rdf:value 1 ] ,
+                       [ rdfs:label "5-String Bass" ; rdf:value 2 ] ;
+        pg:group <https://mod.audio/plugins/guitar-to-cv#group-tracking> ;
+    ] , [
+        a lv2:ControlPort, lv2:InputPort ;
+        lv2:index 7 ;
+        lv2:symbol "sensitivity" ;
+        lv2:name "Sensitivity" ;
+        lv2:default 50.0 ;
+        lv2:minimum 0.1 ;
+        lv2:maximum 100.0 ;
+        units:unit units:pc ;
+        pg:group <https://mod.audio/plugins/guitar-to-cv#group-tracking> ;
+    ] , [
+        a lv2:ControlPort, lv2:InputPort ;
+        lv2:index 8 ;
+        lv2:symbol "confidence" ;
+        lv2:name "Confidence" ;
+        lv2:default 12.5 ;
+        lv2:minimum 0.0 ;
+        lv2:maximum 100.0 ;
+        units:unit units:pc ;
+        pg:group <https://mod.audio/plugins/guitar-to-cv#group-tracking> ;
+    ] , [
+        a lv2:ControlPort, lv2:InputPort ;
+        lv2:index 9 ;
+        lv2:symbol "octave" ;
+        lv2:name "Octave" ;
+        lv2:default 0 ;
+        lv2:minimum -3 ;
+        lv2:maximum 3 ;
+        lv2:portProperty lv2:integer ;
+        pg:group <https://mod.audio/plugins/guitar-to-cv#group-pitch> ;
+    ] , [
+        a lv2:ControlPort, lv2:InputPort ;
+        lv2:index 10 ;
+        lv2:symbol "transpose" ;
+        lv2:name "Transpose" ;
+        lv2:default 0 ;
+        lv2:minimum -12 ;
+        lv2:maximum 12 ;
+        lv2:portProperty lv2:integer ;
+        units:unit units:semitone12TET ;
+        pg:group <https://mod.audio/plugins/guitar-to-cv#group-pitch> ;
+    ] , [
+        a lv2:ControlPort, lv2:InputPort ;
+        lv2:index 11 ;
+        lv2:symbol "glide" ;
+        lv2:name "Glide" ;
+        lv2:default 0.0 ;
+        lv2:minimum 0.0 ;
+        lv2:maximum 1000.0 ;
+        units:unit units:ms ;
+        pg:group <https://mod.audio/plugins/guitar-to-cv#group-pitch> ;
+    ] , [
+        a lv2:ControlPort, lv2:InputPort ;
+        lv2:index 12 ;
+        lv2:symbol "hold_pitch" ;
+        lv2:name "Hold Pitch" ;
+        lv2:default 1 ;
+        lv2:minimum 0 ;
+        lv2:maximum 1 ;
+        lv2:portProperty lv2:integer, lv2:toggled ;
+        pg:group <https://mod.audio/plugins/guitar-to-cv#group-pitch> ;
+    ] , [
+        a lv2:ControlPort, lv2:InputPort ;
+        lv2:index 13 ;
+        lv2:symbol "retrigger" ;
+        lv2:name "Retrigger" ;
+        lv2:default 1 ;
+        lv2:minimum 0 ;
+        lv2:maximum 1 ;
+        lv2:portProperty lv2:integer, lv2:toggled ;
+        pg:group <https://mod.audio/plugins/guitar-to-cv#group-pitch> ;
+    ] , [
+        a lv2:ControlPort, lv2:InputPort ;
+        lv2:index 14 ;
+        lv2:symbol "compress" ;
+        lv2:name "Compress Dynamics" ;
+        lv2:shortName "Compress" ;
+        lv2:default 1 ;
+        lv2:minimum 0 ;
+        lv2:maximum 1 ;
+        lv2:portProperty lv2:integer, lv2:toggled ;
+        pg:group <https://mod.audio/plugins/guitar-to-cv#group-dynamics> ;
+    ] , [
+        a lv2:ControlPort, lv2:InputPort ;
+        lv2:index 15 ;
+        lv2:symbol "dyn_gain" ;
+        lv2:name "Dynamics Gain" ;
+        lv2:shortName "Dyn Gain" ;
+        lv2:default 0.0 ;
+        lv2:minimum -24.0 ;
+        lv2:maximum 24.0 ;
+        units:unit units:db ;
+        pg:group <https://mod.audio/plugins/guitar-to-cv#group-dynamics> ;
+    ] , [
+        a lv2:ControlPort, lv2:InputPort ;
+        lv2:index 16 ;
+        lv2:symbol "dyn_release" ;
+        lv2:name "Dynamics Release" ;
+        lv2:shortName "Dyn Release" ;
+        lv2:default 50.0 ;
+        lv2:minimum 5.0 ;
+        lv2:maximum 1000.0 ;
+        lv2:portProperty pprop:logarithmic ;
+        units:unit units:ms ;
+        pg:group <https://mod.audio/plugins/guitar-to-cv#group-dynamics> ;
+    ] , [
+        a lv2:ControlPort, lv2:OutputPort ;
+        lv2:index 17 ;
+        lv2:symbol "detected_pitch" ;
+        lv2:name "Detected Pitch" ;
+        lv2:default 0.0 ;
+        lv2:minimum 0.0 ;
+        lv2:maximum 22050.0 ;
+        units:unit units:hz ;
+    ] .
+
+<https://mod.audio/plugins/guitar-to-cv#group-tracking>
+    a pg:InputGroup ;
+    lv2:symbol "tracking" ;
+    lv2:name "Tracking" ;
+    lv2:index 0 .
+
+<https://mod.audio/plugins/guitar-to-cv#group-pitch>
+    a pg:InputGroup ;
+    lv2:symbol "pitch" ;
+    lv2:name "Pitch" ;
+    lv2:index 1 .
+
+<https://mod.audio/plugins/guitar-to-cv#group-dynamics>
+    a pg:InputGroup ;
+    lv2:symbol "dynamics" ;
+    lv2:name "Dynamics" ;
+    lv2:index 2 .
